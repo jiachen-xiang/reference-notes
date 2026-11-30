@@ -1,6 +1,6 @@
 {
-  "name": "Reference",
-  "short_name": "Reference",
+  "name": "Firefly",
+  "short_name": "Firefly",
   "description": "Encrypted offline notes.",
   "start_url": "./index.html",
   "scope": "./",
